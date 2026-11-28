@@ -3,313 +3,427 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CYBER PULSE — Киберклуб и онлайн-бронирование</title>
+  <title>FRAME TIME — Компьютерный клуб 24/7 в г. Чайковский</title>
+  <meta name="description" content="Компьютерный клуб FRAME TIME в г. Чайковский: мощные игровые ПК 144 и 240 Гц, VIP-зал, PlayStation 5, локальные турниры и круглосуточный режим работы 24/7.">
+  <meta name="theme-color" content="#101211">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FRAME TIME — Компьютерный клуб 24/7 в г. Чайковский">
+  <meta property="og:description" content="Игровые зоны Standart, VIP Room и PlayStation 5 в г. Чайковский. Работаем круглосуточно от 100 ₽ в час.">
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="logo.png">
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip-link" href="#main-content">Перейти к основному содержанию</a>
+
+  <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="logo">
-        <span class="logo-dot"></span>
-        CYBER<span>PULSE</span>
+      <a class="brand-logo" href="#top" aria-label="FRAME TIME — на главную">
+        <img class="brand-mark" src="logo.png" alt="Логотип FRAME TIME" width="40" height="40">
+        <span class="brand-sep" aria-hidden="true">|</span>
+        <span class="brand-text">FRAME TIME</span>
+        <span class="brand-meta">· Чайковский · 24/7</span>
       </a>
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="#zones">Зоны и железо</a>
-        <a href="#booking">Бронирование</a>
-        <a href="#contacts">Контакты</a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#zones">Зоны и железо</a></li>
+          <li><a class="nav-link" href="#prices">Прайс</a></li>
+          <li><a class="nav-link" href="#promos">Турниры и акции</a></li>
+          <li><a class="nav-link" href="#contacts">Контакты</a></li>
+        </ul>
       </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm" type="button" data-open-booking>Забронировать место</button>
+        <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero-glow hero-glow--purple" aria-hidden="true"></div>
-      <div class="hero-glow hero-glow--cyan" aria-hidden="true"></div>
-
+  <main id="main-content">
+    <section class="hero section" aria-labelledby="hero-title">
       <div class="container hero-inner">
-        <div class="hero-badge">OPEN 24/7 // ONLINE BOOKING</div>
-        <h1 class="hero-title">
-          Твоё пространство для<br>
-          <span>чистого FPS и побед</span>
-        </h1>
-        <p class="hero-subtitle">
-          Топовое железо, стабильный пинг и комфортная атмосфера без лишнего шума. Выбирай место на карте зала и бронируй в пару кликов.
-        </p>
-
-        <ul class="hero-specs">
-          <li><strong>RTX 4080</strong><span>Видеокарты</span></li>
-          <li><strong>240–360 Hz</strong><span>Мониторы</span></li>
-          <li><strong>1 Гбит/с</strong><span>Оптоволокно</span></li>
-        </ul>
-
-        <div class="hero-actions">
-          <a href="#booking" class="btn btn-primary">Забронировать место</a>
-          <a href="#zones" class="btn btn-ghost">Смотреть тарифы</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Zones -->
-    <section class="section" id="zones">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-tag">// 01. HARDWARE</span>
-          <h2>Зоны и железо</h2>
-        </div>
-
-        <div class="zones-grid">
-          <article class="zone-card">
-            <div class="zone-card-top">
-              <span class="zone-label">Standard</span>
-              <span class="zone-price">150 ₽<small>/ч</small></span>
-            </div>
-            <p class="zone-desc">Основной зал для комфортной игры в любые тайтлы с высоким FPS.</p>
-            <ul class="zone-specs">
-              <li><span>GPU</span><strong>RTX 4060 8 GB</strong></li>
-              <li><span>Монитор</span><strong>24" FullHD 165 Hz</strong></li>
-              <li><span>CPU / RAM</span><strong>i5-13400F / 32 GB</strong></li>
-              <li><span>Периферия</span><strong>Logitech G Pro</strong></li>
-            </ul>
-            <button type="button" class="btn btn-outline zone-select-btn" data-select-zone="standard">
-              Выбрать Standard
-            </button>
-          </article>
-
-          <article class="zone-card zone-card--featured">
-            <div class="zone-badge">ПОПУЛЯРНОЕ</div>
-            <div class="zone-card-top">
-              <span class="zone-label">VIP</span>
-              <span class="zone-price">250 ₽<small>/ч</small></span>
-            </div>
-            <p class="zone-desc">Увеличенное пространство, топовые девайсы и мониторы 240 Hz для рейтинга.</p>
-            <ul class="zone-specs">
-              <li><span>GPU</span><strong>RTX 4080 16 GB</strong></li>
-              <li><span>Монитор</span><strong>27" 2K 240 Hz</strong></li>
-              <li><span>CPU / RAM</span><strong>i7-14700K / 32 GB</strong></li>
-              <li><span>Периферия</span><strong>HyperX / Superlight</strong></li>
-            </ul>
-            <button type="button" class="btn btn-primary zone-select-btn" data-select-zone="vip">
-              Выбрать VIP
-            </button>
-          </article>
-
-          <article class="zone-card">
-            <div class="zone-card-top">
-              <span class="zone-label">Bootcamp</span>
-              <span class="zone-price">1100 ₽<small>/ч</small></span>
-            </div>
-            <p class="zone-desc">Изолированная комната на 5 ПК для стака, праков и локальных турниров.</p>
-            <ul class="zone-specs">
-              <li><span>Состав</span><strong>5 ПК (вся комната)</strong></li>
-              <li><span>GPU</span><strong>RTX 4080 16 GB</strong></li>
-              <li><span>Монитор</span><strong>24.5" 360 Hz</strong></li>
-              <li><span>Оснащение</span><strong>Шумоизоляция + TV</strong></li>
-            </ul>
-            <button type="button" class="btn btn-outline zone-select-btn" data-select-zone="bootcamp">
-              Выбрать Bootcamp
-            </button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Booking Widget -->
-    <section class="section" id="booking">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-tag">// 02. ONLINE BOOKING</span>
-          <h2>Онлайн-бронирование</h2>
-        </div>
-
-        <div class="booking-layout">
-          <!-- Left: Steps 1-3 -->
-          <div class="booking-steps">
-            <!-- Step 1 -->
-            <div class="booking-panel">
-              <div class="step-header">
-                <span class="step-num">01</span>
-                <h3>Зона и пакет времени</h3>
-              </div>
-
-              <div class="control-block">
-                <span class="control-label">Выберите зону</span>
-                <div class="option-grid option-grid--3" id="zone-options">
-                  <button type="button" class="option-btn active" data-zone="standard">
-                    <strong>Standard</strong>
-                    <span>150 ₽/ч</span>
-                  </button>
-                  <button type="button" class="option-btn" data-zone="vip">
-                    <strong>VIP</strong>
-                    <span>250 ₽/ч</span>
-                  </button>
-                  <button type="button" class="option-btn" data-zone="bootcamp">
-                    <strong>Bootcamp</strong>
-                    <span>1100 ₽/ч</span>
-                  </button>
-                </div>
-              </div>
-
-              <div class="control-block">
-                <span class="control-label">Пакет времени</span>
-                <div class="option-grid option-grid--4" id="pack-options">
-                  <button type="button" class="option-btn active" data-pack="1">
-                    <strong>1 час</strong>
-                    <span>Стандарт</span>
-                  </button>
-                  <button type="button" class="option-btn" data-pack="3">
-                    <strong>3 часа</strong>
-                    <span>Выгода 10%</span>
-                  </button>
-                  <button type="button" class="option-btn" data-pack="5">
-                    <strong>5 часов</strong>
-                    <span>Выгода 15%</span>
-                  </button>
-                  <button type="button" class="option-btn" data-pack="night">
-                    <strong>Ночной</strong>
-                    <span>22:00–08:00</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Step 2 -->
-            <div class="booking-panel">
-              <div class="step-header step-header--between">
-                <div class="step-header-left">
-                  <span class="step-num">02</span>
-                  <h3>Карта зала — выберите место</h3>
-                </div>
-                <div class="seat-legend">
-                  <span><i class="dot dot--free"></i>Свободно</span>
-                  <span><i class="dot dot--selected"></i>Выбрано</span>
-                  <span><i class="dot dot--occupied"></i>Занято</span>
-                </div>
-              </div>
-
-              <div class="hall-screen">ЭКРАН / ЗОНА АДМИНИСТРАТОРА</div>
-              <div class="seat-grid" id="seat-grid" role="group" aria-label="Карта мест"></div>
-            </div>
-
-            <!-- Step 3 -->
-            <div class="booking-panel">
-              <div class="step-header">
-                <span class="step-num">03</span>
-                <h3>Дата и время начала</h3>
-              </div>
-
-              <div class="date-row">
-                <div class="quick-dates">
-                  <button type="button" class="quick-date-btn active" data-day-offset="0">Сегодня</button>
-                  <button type="button" class="quick-date-btn" data-day-offset="1">Завтра</button>
-                </div>
-                <input type="date" id="booking-date" class="input-field date-input" aria-label="Выберите дату">
-              </div>
-
-              <div class="control-block">
-                <span class="control-label">Слот времени</span>
-                <div class="time-grid" id="time-slots">
-                  <button type="button" class="time-btn" data-time="12:00">12:00</button>
-                  <button type="button" class="time-btn" data-time="14:00">14:00</button>
-                  <button type="button" class="time-btn" data-time="16:00">16:00</button>
-                  <button type="button" class="time-btn active" data-time="18:00">18:00</button>
-                  <button type="button" class="time-btn" data-time="20:00">20:00</button>
-                  <button type="button" class="time-btn" data-time="22:00">22:00</button>
-                </div>
-              </div>
-            </div>
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Работаем 24/7 · г. Чайковский</span>
           </div>
 
-          <!-- Right: Step 4 Summary & Checkout -->
-          <aside class="booking-summary">
-            <div class="step-header">
-              <span class="step-num">04</span>
-              <h3>Итого</h3>
-            </div>
+          <h1 class="hero-title" id="hero-title">
+            Компьютерный клуб FRAME TIME в Чайковском
+          </h1>
 
-            <dl class="summary-list">
-              <div>
-                <dt>Зона</dt>
-                <dd id="sum-zone">Standard</dd>
+          <p class="hero-lead">
+            Игровые ПК с мониторами 165 Гц, отдельная VIP-комната и зона PlayStation 5 с 4K-экраном. Стабильный пинг и тариф от 100 ₽ в час круглосуточно.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-open-booking>Забронировать ПК</button>
+            <a class="btn btn-outline" href="#prices">Смотреть прайс</a>
+          </div>
+        </div>
+
+        <ul class="hero-features" aria-label="Преимущества клуба">
+          <li class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </span>
+            <h2 class="feature-title">Турниры</h2>
+            <p class="feature-desc">Регулярные городские ланы и миксы по CS2 и Dota 2.</p>
+          </li>
+
+          <li class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </span>
+            <h2 class="feature-title">24/7</h2>
+            <p class="feature-desc">Открыты круглосуточно без выходных и ночных наценок.</p>
+          </li>
+
+          <li class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                <line x1="7" y1="7" x2="7.01" y2="7"></line>
+              </svg>
+            </span>
+            <h2 class="feature-title">Акции</h2>
+            <p class="feature-desc">Выгодные пакеты на 3 и 5 часов, ночной тариф от 75 ₽/ч.</p>
+          </li>
+
+          <li class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <line x1="9" y1="1" x2="9" y2="4"></line>
+                <line x1="15" y1="1" x2="15" y2="4"></line>
+                <line x1="9" y1="20" x2="9" y2="23"></line>
+                <line x1="15" y1="20" x2="15" y2="23"></line>
+                <line x1="20" y1="9" x2="23" y2="9"></line>
+                <line x1="20" y1="14" x2="23" y2="14"></line>
+                <line x1="1" y1="9" x2="4" y2="9"></line>
+                <line x1="1" y1="14" x2="4" y2="14"></line>
+              </svg>
+            </span>
+            <h2 class="feature-title">Мощное железо</h2>
+            <p class="feature-desc">Сборки на RTX, быстрые SSD и киберспортивная периферия.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="zones" aria-labelledby="zones-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Конфигурации и залы</p>
+          <h2 class="section-title" id="zones-title">Игровые зоны и железо</h2>
+          <p class="section-subtitle">Три формата под любую задачу: общий зал для быстрых каток, закрытый VIP для команды и диванная консоль.</p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="loft-card">
+            <div class="card-head">
+              <span class="card-tag">Общий зал</span>
+              <h3 class="card-title">STANDART</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <dl class="specs-list">
+              <div class="spec-row">
+                <dt>Видеокарта</dt>
+                <dd>GeForce RTX 4060 TI</dd>
               </div>
-              <div>
-                <dt>Пакет</dt>
-                <dd id="sum-pack">1 час</dd>
+              <div class="spec-row">
+                <dt>Процессор</dt>
+                <dd> Core i5 </dd>
               </div>
-              <div>
-                <dt>Место</dt>
-                <dd id="sum-seat" class="is-empty">Не выбрано</dd>
+              <div class="spec-row">
+                <dt>Монитор</dt>
+                <dd>Fast IPS · 165 Гц</dd>
               </div>
-              <div>
-                <dt>Дата и время</dt>
-                <dd id="sum-datetime">—</dd>
+              <div class="spec-row">
+                <dt>Периферия</dt>
+                <dd>Гарнитура от Ajazz</dd>
               </div>
             </dl>
-
-            <div class="summary-total">
-              <span>К оплате</span>
-              <strong id="sum-price">150 ₽</strong>
+            <div class="card-footer">
+              <button class="btn btn-outline btn-block" type="button" data-open-booking data-zone="STANDART">Забронировать Standart</button>
             </div>
+          </article>
 
-            <form id="booking-form" class="checkout-form" novalidate>
-              <div class="field">
-                <label for="client-name">Никнейм / Имя</label>
-                <input type="text" id="client-name" class="input-field" placeholder="Например, Rin" autocomplete="name" required>
+          <article class="loft-card loft-card-featured">
+            <div class="card-head">
+              <span class="card-tag card-tag-neon">Киберспорт</span>
+              <h3 class="card-title">VIP ROOM</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <dl class="specs-list">
+              <div class="spec-row">
+                <dt>Видеокарта</dt>
+                <dd>GeForce RTX 4060 TI</dd>
               </div>
-
-              <div class="field">
-                <label for="client-phone">Телефон</label>
-                <input type="tel" id="client-phone" class="input-field" placeholder="+7 (999) 123-45-67" autocomplete="tel" required>
+              <div class="spec-row">
+                <dt>Процессор</dt>
+                <dd> Ryzen 7 </dd>
               </div>
-
-              <div class="form-checkboxes">
-                <label class="checkbox-label">
-                  <input type="checkbox" id="consent-pd" name="consentPd" required>
-                  <span>
-                    Я даю согласие на обработку персональных данных в соответствии с
-                    <a href="privacy.html" target="_blank" rel="noopener noreferrer">Политикой конфиденциальности</a>
-                  </span>
-                </label>
-
-                <label class="checkbox-label">
-                  <input type="checkbox" id="consent-news" name="consentNews">
-                  <span>Согласен получать уведомления об акциях и турнирах клуба</span>
-                </label>
+              <div class="spec-row">
+                <dt>Монитор</dt>
+                <dd>Fast IPS · 165 Гц</dd>
               </div>
+              <div class="spec-row">
+                <dt>Периферия</dt>
+                <dd>Гарнитура от Ajazz</dd>
+              </div>
+            </dl>
+            <div class="card-footer">
+              <button class="btn btn-primary btn-block" type="button" data-open-booking data-zone="VIP ROOM">Забронировать VIP</button>
+            </div>
+          </article>
 
-              <p class="form-error" id="form-error" role="alert" hidden></p>
-
-              <button type="submit" class="btn btn-primary btn-full">Подтвердить бронь</button>
-              <p class="form-note">Оплата на месте перед началом сессии. Бронь держится 15 минут.</p>
-            </form>
-          </aside>
+          <article class="loft-card">
+            <div class="card-head">
+              <span class="card-tag">Лаунж-зона</span>
+              <h3 class="card-title">PLAYSTATION 5</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <dl class="specs-list">
+              <div class="spec-row">
+                <dt>Консоль</dt>
+                <dd>Sony PlayStation 5</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Экран</dt>
+                <dd>4K UHD ТВ 65" · HDR</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Геймпады</dt>
+                <dd>2 шт. DualSense в базе</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Игры</dt>
+                <dd>FC, UFC, Mortal Kombat, Co-op</dd>
+              </div>
+            </dl>
+            <div class="card-footer">
+              <button class="btn btn-outline btn-block" type="button" data-open-booking data-zone="PLAYSTATION 5">Забронировать PS5</button>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Contacts -->
-    <section class="section" id="contacts">
+    <section class="section section-alt" id="prices" aria-labelledby="prices-title">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">// 03. LOCATION</span>
-          <h2>Контакты</h2>
+          <p class="section-eyebrow">ПН–ВС · Единая сетка</p>
+          <h2 class="section-title" id="prices-title">Прайс-лист клуба</h2>
+          <p class="section-subtitle">Фиксированные тарифы в любой день недели. Выберите подходящий пакет и забронируйте место за минуту.</p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="loft-card price-card">
+            <div class="card-head">
+              <span class="card-tag">1 место</span>
+              <h3 class="card-title">STANDART</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <ul class="price-list">
+              <li class="price-row">
+                <span class="price-name">1 час</span>
+                <span class="price-value">100 ₽</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">3 часа</span>
+                <span class="price-value">250 ₽</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">5 часов</span>
+                <span class="price-value">400 ₽</span>
+              </li>
+              <li class="price-row price-row-highlight">
+                <span class="price-name">Ночь (23:00–07:00)</span>
+                <span class="price-value">75 ₽/ч</span>
+              </li>
+            </ul>
+            <div class="card-footer">
+              <button class="btn btn-outline btn-block" type="button" data-open-booking data-zone="STANDART" data-tariff="1 час — 100 ₽">Выбрать Standart</button>
+            </div>
+          </article>
+
+          <article class="loft-card price-card loft-card-featured">
+            <div class="card-head">
+              <span class="card-tag card-tag-neon">1 место</span>
+              <h3 class="card-title">VIP ROOM</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <ul class="price-list">
+              <li class="price-row">
+                <span class="price-name">1 час</span>
+                <span class="price-value">140 ₽</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">3 часа</span>
+                <span class="price-value">400 ₽</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">5 часов</span>
+                <span class="price-value">600 ₽</span>
+              </li>
+              <li class="price-row price-row-highlight">
+                <span class="price-name">Ночь (23:00–07:00)</span>
+                <span class="price-value">100 ₽/ч</span>
+              </li>
+            </ul>
+            <div class="card-footer">
+              <button class="btn btn-primary btn-block" type="button" data-open-booking data
+              -zone="VIP ROOM" data-tariff="1 час — 140 ₽">Выбрать VIP Room</button>
+            </div>
+          </article>
+
+          <article class="loft-card price-card">
+            <div class="card-head">
+              <span class="card-tag">2 чел. в базе</span>
+              <h3 class="card-title">PLAYSTATION 5</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <ul class="price-list">
+              <li class="price-row">
+                <span class="price-name">1 час</span>
+                <span class="price-value">200 ₽</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">3 часа</span>
+                <span class="price-value">500 ₽</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">5 часов</span>
+                <span class="price-value">900 ₽</span>
+              </li>
+              <li class="price-row price-row-highlight">
+                <span class="price-name">Ночь (23:00–07:00)</span>
+                <span class="price-value">1400 ₽</span>
+              </li>
+              <li class="price-row price-row-extra">
+                <span class="price-name">+1 человек</span>
+                <span class="price-value">50 ₽</span>
+              </li>
+            </ul>
+            <div class="card-footer">
+              <button class="btn btn-outline btn-block" type="button" data-open-booking data-zone="PLAYSTATION 5" data-tariff="1 час — 200 ₽">Выбрать PS5</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="promos" aria-labelledby="promos-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">События и выгода</p>
+          <h2 class="section-title" id="promos-title">Турниры и акции</h2>
+          <p class="section-subtitle">Ночные сессии без переплат, городские соревнования и стартовые условия для новых игроков в Чайковском.</p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="loft-card promo-card">
+            <div class="card-head">
+              <span class="card-tag card-tag-neon">23:00 – 07:00</span>
+              <h3 class="card-title">Ночной пакет</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <p class="promo-desc">
+              Сниженная стоимость часа на всю ночь: 75 ₽/ч в Standart, 100 ₽/ч в VIP Room или 1400 ₽ за всю ночь в зоне PlayStation 5 для компании.
+            </p>
+            <div class="card-footer">
+              <button class="btn btn-outline btn-block" type="button" data-open-booking data-zone="STANDART" data-tariff="Ночь (23:00–07:00) — 75 ₽/ч">Забронировать ночь</button>
+            </div>
+          </article>
+
+          <article class="loft-card promo-card">
+            <div class="card-head">
+              <span class="card-tag">CS2 / Dota 2</span>
+              <h3 class="card-title">Локальные турниры</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <p class="promo-desc">
+              Регулярные командные ланы 5×5 и миксы 2×2 среди игроков клуба. Сетка, равные конфиги в VIP-зоне и призовой фонд на баланс.
+            </p>
+            <div class="card-footer">
+              <button class="btn btn-outline btn-block" type="button" data-open-booking data-zone="VIP ROOM" data-tariff="5 часов — 600 ₽">Занять буткемп</button>
+            </div>
+          </article>
+
+          <article class="loft-card promo-card">
+            <div class="card-head">
+              <span class="card-tag">Новым гостям</span>
+              <h3 class="card-title">Бонус за первый визит</h3>
+            </div>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <p class="promo-desc">
+              При первом посещении клуба или бронировании компании от 3 мест закрепим соседние компьютеры в одном ряду без доплаты.
+            </p>
+            <div class="card-footer">
+              <button class="btn btn-outline btn-block" type="button" data-open-booking data-zone="STANDART" data-tariff="3 часа — 250 ₽">Забронировать визит</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Локация и график</p>
+          <h2 class="section-title" id="contacts-title">Контакты клуба</h2>
         </div>
 
         <div class="contacts-grid">
-          <div class="contact-card">
-            <span class="contact-label">Адрес</span>
-            <strong>ул. Киберспортивная, 42</strong>
-            <p>Вход со стороны проспекта, цокольный этаж</p>
+          <div class="loft-card contact-card">
+            <h3 class="card-title">FRAME TIME · Чайковский</h3>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <dl class="specs-list">
+              <div class="spec-row">
+                <dt>Адрес</dt>
+                <dd>г. Чайковский, ул. Советская, 47</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Режим работы</dt>
+                <dd class="text-neon">Круглосуточно 24/7</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Телефон</dt>
+                <dd>[Телефон клуба]</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Email</dt>
+                <dd>[Email]</dd>
+              </div>
+            </dl>
           </div>
-          <div class="contact-card">
-            <span class="contact-label">Режим работы</span>
-            <strong>Круглосуточно 24/7</strong>
-            <p>Без выходных и технических перерывов</p>
-          </div>
-          <div class="contact-card">
-            <span class="contact-label">Связь</span>
-            <strong>+7 (900) 555-35-35</strong>
-            <p>Telegram: @cyberpulse_club</p>
+
+          <div class="loft-card contact-cta-card">
+            <h3 class="card-title">Быстрая бронь мест</h3>
+            <div class="neon-divider" aria-hidden="true"></div>
+            <p class="promo-desc">
+              Зафиксируйте нужную зону и количество мест заранее — администратор увидит заявку и подготовит компьютеры или геймпады к вашему приходу.
+            </p>
+            <div class="card-footer">
+              <button class="btn btn-primary btn-block" type="button" data-open-booking>Забронировать место</button>
+            </div>
           </div>
         </div>
       </div>
@@ -318,377 +432,135 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 CYBER PULSE. Все права защищены.</span>
-      <a href="privacy.html" class="footer-legal">Политика обработки персональных данных</a>
-      <span class="footer-mono">DEMO // FRONTEND BOOKING ENGINE</span>
+      <div class="footer-col">
+        <div class="brand-logo footer-logo">
+          <img class="brand-mark" src="logo.png" alt="Логотип FRAME TIME" width="40" height="40">
+          <span class="brand-sep" aria-hidden="true">|</span>
+          <span class="brand-text">FRAME TIME</span>
+          <span class="brand-meta">· Чайковский · 24/7</span>
+        </div>
+        <p class="footer-copy">Демо-сайт компьютерного клуба. Работаем круглосуточно.</p>
+      </div>
+
+      <div class="footer-col footer-legal">
+        <p>[ИП/ООО] · ИНН: [ИНН]</p>
+        <p>г. Чайковский, ул. Советская, 47 · Email: [Email]</p>
+      </div>
+
+      <div class="footer-col footer-links">
+        <a class="footer-link" href="privacy.html">Политика обработки персональных данных</a>
+        <a class="footer-link" href="#top">Наверх ↑</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Confirmation Modal -->
-  <div class="modal-backdrop" id="confirm-modal" aria-hidden="true">
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button type="button" class="modal-close" id="modal-close-x" aria-label="Закрыть">&times;</button>
-      <div class="modal-icon">✓</div>
-      <span class="modal-tag">DEMO MODE // BOOKING CONFIRMED</span>
-      <h3 id="modal-title">Место забронировано!</h3>
-      <p class="modal-code">Номер брони: <strong id="modal-booking-id">CP-000000</strong></p>
+  <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow">Онлайн-бронь · 24/7</p>
+          <h2 class="modal-title" id="booking-modal-title">Забронировать место</h2>
+        </div>
+        <button class="modal-close" type="button" id="modal-close" aria-label="Закрыть окно бронирования">&times;</button>
+      </div>
 
-      <div class="modal-details" id="modal-details"></div>
+      <form class="booking-form" id="booking-form" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label class="form-label" for="booking-zone">Зона *</label>
+            <select class="form-input" id="booking-zone" name="zone" required>
+              <option value="STANDART">STANDART (165 Гц)</option>
+              <option value="VIP ROOM">VIP ROOM (165 Гц)</option>
+              <option value="PLAYSTATION 5">PLAYSTATION 5 (4K ТВ)</option>
+            </select>
+            <span class="field-error" id="error-zone" aria-live="polite"></span>
+          </div>
 
-      <button type="button" class="btn btn-primary btn-full" id="modal-ok-btn">Отлично</button>
+          <div class="form-field">
+            <label class="form-label" for="booking-tariff">Тариф *</label>
+            <select class="form-input" id="booking-tariff" name="tariff" required>
+              <option value="1 час — 100 ₽">1 час — 100 ₽</option>
+              <option value="3 часа — 250 ₽">3 часа — 250 ₽</option>
+              <option value="5 часов — 400 ₽">5 часов — 400 ₽</option>
+              <option value="Ночь (23:00–07:00) — 75 ₽/ч">Ночь (23:00–07:00) — 75 ₽/ч</option>
+            </select>
+            <span class="field-error" id="error-tariff" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="booking-datetime">Дата и время прихода *</label>
+            <input class="form-input" id="booking-datetime" name="datetime" type="datetime-local" required>
+            <span class="field-error" id="error-datetime" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="booking-seats">Кол-во мест (1–5) *</label>
+            <input class="form-input" id="booking-seats" name="seats" type="number" min="1" max="5" value="1" required>
+            <span class="field-error" id="error-seats" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="booking-name">Имя *</label>
+            <input class="form-input" id="booking-name" name="name" type="text" placeholder="Ваше имя" maxlength="50" autocomplete="name" required>
+            <span class="field-error" id="error-name" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="booking-phone">Телефон (РФ) *</label>
+            <input class="form-input" id="booking-phone" name="phone" type="tel" placeholder="+7 (9__) ___-__-__" autocomplete="tel" inputmode="tel" required>
+            <span class="field-error" id="error-phone" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="booking-comment">Комментарий</label>
+          <textarea class="form-input form-textarea" id="booking-comment" name="comment" rows="2" maxlength="300" placeholder="Например: нужны места рядом или +1 геймпад на PS5"></textarea>
+        </div>
+
+        <div class="consent-group">
+          <label class="checkbox-row" for="consent-pd">
+            <input class="checkbox-input" id="consent-pd" name="consentPd" type="checkbox" required>
+            <span class="checkbox-text">
+              Даю согласие на обработку персональных данных в соответствии с <a href="privacy.html" target="_blank" rel="noopener">Политикой обработки ПДн</a> *
+            </span>
+          </label>
+          <span class="field-error" id="error-consent" aria-live="polite"></span>
+
+          <label class="checkbox-row" for="consent-promo">
+            <input class="checkbox-input" id="consent-promo" name="consentPromo" type="checkbox">
+            <span class="checkbox-text">
+              Хочу получать анонсы турниров и акций клуба FRAME TIME (необязательно)
+            </span>
+          </label>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary btn-block" type="submit">Отправить заявку</button>
+        </div>
+      </form>
+
+      <div class="tg-preview" id="tg-preview" hidden>
+        <div class="tg-preview-head">
+          <span class="status-dot" aria-hidden="true"></span>
+          <h3 class="tg-preview-title">Так заявка прилетит администратору в Telegram-бот</h3>
+        </div>
+        <pre class="tg-message" id="tg-message"></pre>
+        <p class="tg-note">Демо-режим: данные остаются в браузере и никуда не передаются.</p>
+        <div class="tg-actions">
+          <button class="btn btn-outline" type="button" id="booking-reset">Новая бронь</button>
+          <button class="btn btn-primary" type="button" id="booking-done">Закрыть</button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- Cookie-баннер -->
-  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Уведомление о cookie" hidden>
-    <p class="cookie-banner__text">
-      Мы используем файлы cookie для корректной работы сайта. Продолжая пользоваться сайтом, вы соглашаетесь с
-      <a href="privacy.html">Политикой конфиденциальности</a>.
+  <aside class="cookie-banner" id="cookie-banner" aria-label="Уведомление о cookie" hidden>
+    <p class="cookie-text">
+      Мы используем файлы cookie (localStorage) для сохранения настроек интерфейса. Подробнее — в <a href="privacy.html">Политике обработки ПДн</a>.
     </p>
-    <button type="button" class="btn btn-primary btn-sm cookie-banner__btn" id="cookie-accept">Понятно</button>
-  </div>
+    <button class="btn btn-primary btn-sm" type="button" id="cookie-accept">Принять</button>
+  </aside>
 
-  <script>
-    (function () {
-      const ZONES = {
-        standard: { name: 'Standard', hourly: 150, night: 700 },
-        vip: { name: 'VIP', hourly: 250, night: 1100 },
-        bootcamp: { name: 'Bootcamp', hourly: 1100, night: 4500 }
-      };
-
-      const PACKS = {
-        '1': { label: '1 час', hours: 1, discount: 1 },
-        '3': { label: '3 часа', hours: 3, discount: 0.9 },
-        '5': { label: '5 часов', hours: 5, discount: 0.85 },
-        'night': { label: 'Ночной (22:00–08:00)', isNight: true }
-      };
-
-      // Изначально занятые места по зонам (в текущей сессии обновляются после брони)
-      const occupiedByZone = {
-        standard: new Set(['ПК-02', 'ПК-05', 'ПК-08']),
-        vip: new Set(['ПК-01', 'ПК-06']),
-        bootcamp: new Set(['ПК-04', 'ПК-09'])
-      };
-
-      const state = {
-        zone: 'standard',
-        pack: '1',
-        seat: null,
-        date: '',
-        time: '18:00'
-      };
-
-      // DOM
-      const zoneButtons = document.querySelectorAll('#zone-options .option-btn');
-      const packButtons = document.querySelectorAll('#pack-options .option-btn');
-      const quickZoneLinks = document.querySelectorAll('.zone-select-btn');
-      const seatGrid = document.getElementById('seat-grid');
-      const dateInput = document.getElementById('booking-date');
-      const quickDateBtns = document.querySelectorAll('.quick-date-btn');
-      const timeButtons = document.querySelectorAll('#time-slots .time-btn');
-
-      const sumZone = document.getElementById('sum-zone');
-      const sumPack = document.getElementById('sum-pack');
-      const sumSeat = document.getElementById('sum-seat');
-      const sumDatetime = document.getElementById('sum-datetime');
-      const sumPrice = document.getElementById('sum-price');
-
-      const form = document.getElementById('booking-form');
-      const nameInput = document.getElementById('client-name');
-      const phoneInput = document.getElementById('client-phone');
-      const formError = document.getElementById('form-error');
-      const consentPd = document.getElementById('consent-pd');
-
-      const modal = document.getElementById('confirm-modal');
-      const modalBookingId = document.getElementById('modal-booking-id');
-      const modalDetails = document.getElementById('modal-details');
-      const modalCloseX = document.getElementById('modal-close-x');
-      const modalOkBtn = document.getElementById('modal-ok-btn');
-
-      // Helpers
-      function toIsoDate(offsetDays = 0) {
-        const d = new Date();
-        d.setDate(d.getDate() + offsetDays);
-        const y = d.getFullYear();
-        const m = String(d.getMonth() + 1).padStart(2, '0');
-        const day = String(d.getDate()).padStart(2, '0');
-        return `${y}-${m}-${day}`;
-      }
-
-      function formatDisplayDate(iso) {
-        if (!iso) return '—';
-        const [y, m, d] = iso.split('-');
-        return `${d}.${m}.${y}`;
-      }
-
-      function calculatePrice() {
-        const zone = ZONES[state.zone];
-        const pack = PACKS[state.pack];
-        if (pack.isNight) return zone.night;
-        return Math.round(zone.hourly * pack.hours * pack.discount);
-      }
-
-      function showError(msg) {
-        formError.textContent = msg;
-        formError.hidden = false;
-      }
-
-      function clearError() {
-        formError.textContent = '';
-        formError.hidden = true;
-      }
-
-      function renderSeats() {
-        seatGrid.innerHTML = '';
-        const occupied = occupiedByZone[state.zone];
-
-        for (let i = 1; i <= 10; i++) {
-          const seatId = `ПК-${String(i).padStart(2, '0')}`;
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'seat-btn';
-          btn.dataset.seat = seatId;
-
-          const isOccupied = occupied.has(seatId);
-          const isSelected = state.seat === seatId;
-
-          if (isOccupied) {
-            btn.classList.add('occupied');
-            btn.disabled = true;
-          } else if (isSelected) {
-            btn.classList.add('selected');
-          }
-
-          btn.innerHTML = `<span class="seat-id">${seatId}</span><span class="seat-status">${isOccupied ? 'Занято' : (isSelected ? 'Выбрано' : 'Свободно')}</span>`;
-
-          if (!isOccupied) {
-            btn.addEventListener('click', () => {
-              state.seat = state.seat === seatId ? null : seatId;
-              clearError();
-              renderSeats();
-              updateSummary();
-            });
-          }
-
-          seatGrid.appendChild(btn);
-        }
-      }
-
-      function updateSummary() {
-        sumZone.textContent = ZONES[state.zone].name;
-        sumPack.textContent = PACKS[state.pack].label;
-
-        if (state.seat) {
-          sumSeat.textContent = state.seat;
-          sumSeat.classList.remove('is-empty');
-        } else {
-          sumSeat.textContent = 'Не выбрано';
-          sumSeat.classList.add('is-empty');
-        }
-
-        const timeText = state.pack === 'night' ? '22:00' : (state.time || '—');
-        sumDatetime.textContent = `${formatDisplayDate(state.date)}, ${timeText}`;
-        sumPrice.textContent = `${calculatePrice().toLocaleString('ru-RU')} ₽`;
-      }
-
-      function selectZone(zoneKey) {
-        state.zone = zoneKey;
-        state.seat = null;
-        zoneButtons.forEach((b) => b.classList.toggle('active', b.dataset.zone === zoneKey));
-        clearError();
-        renderSeats();
-        updateSummary();
-      }
-
-      function formatRuPhone(value) {
-        let digits = value.replace(/\D/g, '');
-        if (!digits) return '';
-        if (digits[0] === '8') digits = '7' + digits.slice(1);
-        if (digits[0] === '9') digits = '7' + digits;
-        digits = digits.slice(0, 11);
-
-        let res = '+' + digits[0];
-        if (digits.length > 1) res += ' (' + digits.slice(1, 4);
-        if (digits.length >= 5) res += ') ' + digits.slice(4, 7);
-        if (digits.length >= 8) res += '-' + digits.slice(7, 9);
-        if (digits.length >= 10) res += '-' + digits.slice(9, 11);
-        return res;
-      }
-
-      function isValidRuPhone(value) {
-        const digits = value.replace(/\D/g, '');
-        // Ровно 11 цифр, начинается с 79 или 89 (мобильные РФ)
-        if (!/^[78]9\d{9}$/.test(digits)) return false;
-        // Защита от фейков вроде +7 (999) 999-99-99
-        if (/^(\d)\1{9}$/.test(digits.slice(1))) return false;
-        return true;
-      }
-
-      consentPd.addEventListener('change', clearError);
-      phoneInput.addEventListener('input', (e) => {
-        e.target.value = formatRuPhone(e.target.value);
-        clearError();
-      });
-
-      // Init Date
-      const todayIso = toIsoDate(0);
-      dateInput.min = todayIso;
-      dateInput.value = todayIso;
-      state.date = todayIso;
-
-      // Listeners: Zones
-      zoneButtons.forEach((btn) => {
-        btn.addEventListener('click', () => selectZone(btn.dataset.zone));
-      });
-
-      quickZoneLinks.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          selectZone(btn.dataset.selectZone);
-          document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
-        });
-      });
-
-      // Listeners: Packs
-      packButtons.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          state.pack = btn.dataset.pack;
-          packButtons.forEach((b) => b.classList.toggle('active', b === btn));
-
-          // Для ночного пакета автоматически подсвечиваем 22:00
-          if (state.pack === 'night') {
-            state.time = '22:00';
-            timeButtons.forEach((tb) => tb.classList.toggle('active', tb.dataset.time === '22:00'));
-          }
-          updateSummary();
-        });
-      });
-
-      // Listeners: Dates
-      quickDateBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const offset = Number(btn.dataset.dayOffset);
-          const iso = toIsoDate(offset);
-          state.date = iso;
-          dateInput.value = iso;
-          quickDateBtns.forEach((b) => b.classList.toggle('active', b === btn));
-          updateSummary();
-        });
-      });
-
-      dateInput.addEventListener('change', (e) => {
-        state.date = e.target.value || todayIso;
-        quickDateBtns.forEach((b) => {
-          const offset = Number(b.dataset.dayOffset);
-          b.classList.toggle('active', toIsoDate(offset) === state.date);
-        });
-        updateSummary();
-      });
-
-      // Listeners: Time
-      timeButtons.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          state.time = btn.dataset.time;
-          timeButtons.forEach((b) => b.classList.toggle('active', b === btn));
-          updateSummary();
-        });
-      });
-
-      // Modal controls
-      function openModal(bookingId, detailsHtml) {
-        modalBookingId.textContent = bookingId;
-        modalDetails.innerHTML = detailsHtml;
-        modal.classList.add('is-open');
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeModal() {
-        modal.classList.remove('is-open');
-        modal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-      }
-
-      modalCloseX.addEventListener('click', closeModal);
-      modalOkBtn.addEventListener('click', closeModal);
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) closeModal();
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
-      });
-
-      // Form submit
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        clearError();
-
-        const name = nameInput.value.trim();
-        const phone = phoneInput.value.trim();
-
-        if (!state.seat) {
-          showError('Выберите свободное место на карте зала (Шаг 02).');
-          return;
-        }
-        if (!state.date || !state.time) {
-          showError('Укажите дату и слот времени (Шаг 03).');
-          return;
-        }
-        if (name.length < 2) {
-          showError('Введите никнейм или имя.');
-          nameInput.focus();
-          return;
-        }
-        if (!isValidRuPhone(phone)) {
-          showError('Введите российский мобильный номер в формате +7 (9XX) XXX-XX-XX.');
-          phoneInput.focus();
-          return;
-        }
-        if (!consentPd.checked) {
-          showError('Необходимо согласие на обработку персональных данных.');
-          return;
-        }
-
-        const bookingId = 'CP-' + Math.floor(100000 + Math.random() * 900000);
-        const price = calculatePrice().toLocaleString('ru-RU');
-        const bookedSeat = state.seat;
-        const zoneName = ZONES[state.zone].name;
-        const packLabel = PACKS[state.pack].label;
-        const dateFormatted = formatDisplayDate(state.date);
-        const timeText = state.pack === 'night' ? '22:00' : state.time;
-
-        // Переводим место в статус "Занято" в текущей сессии
-        occupiedByZone[state.zone].add(bookedSeat);
-        state.seat = null;
-        form.reset();
-        renderSeats();
-        updateSummary();
-
-        openModal(
-          bookingId,
-          `
-            <p><span>Игрок</span><strong>${name.replace(/[<>]/g, '')}</strong></p>
-            <p><span>Зона и место</span><strong>${zoneName} / ${bookedSeat}</strong></p>
-            <p><span>Пакет</span><strong>${packLabel}</strong></p>
-            <p><span>Дата и время</span><strong>${dateFormatted}, ${timeText}</strong></p>
-            <p><span>Сумма</span><strong>${price} ₽</strong></p>
-          `
-        );
-      });
-
-      // Initial render
-      renderSeats();
-      updateSummary();
-      const cookieBanner = document.getElementById('cookie-banner');
-      const cookieAccept = document.getElementById('cookie-accept');
-
-      if (cookieBanner && cookieAccept && !localStorage.getItem('cyber_pulse_cookie_ok')) {
-        cookieBanner.hidden = false;
-        cookieAccept.addEventListener('click', () => {
-          localStorage.setItem('cyber_pulse_cookie_ok', '1');
-          cookieBanner.hidden = true;
-        });
-      }
-    })();
-  </script>
+  <script src="app.js"></script>
 </body>
 </html>
